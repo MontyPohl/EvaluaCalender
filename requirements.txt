@@ -25,5 +25,5 @@ SQLAlchemy==2.0.46
 typing_extensions==4.15.0
 tzdata==2025.3
 tzlocal==5.3.1
-Werkzeug==3.0.3
+Werkzeug==3.1.9
 WTForms==3.1.2
